@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Calendar Notify",
+        "description": "Quando un evento inizia viene notificato sui dispositivi scelti qui. Lascia vuoto quello che non usi.\n\nSalvatore Lentini · DomHouse.it",
+        "data": {
+          "nome": "Nome",
+          "calendari": "Calendari",
+          "google": "Dispositivi Google",
+          "tts": "Voce per Google (motore TTS)",
+          "alexa": "Dispositivi Alexa",
+          "dispositivi": "Dispositivi notifica push (App Home Assistant)",
+          "altri_servizi": "Altri servizi notifica push (Opzionale / Avanzato)"
+        }
+      }
+    },
+    "error": {
+      "nessun_calendario": "Seleziona almeno un calendario",
+      "manca_tts": "Per usare Google scegli anche la voce"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Calendar Notify",
+        "description": "Quando un evento inizia viene notificato sui dispositivi scelti qui. Lascia vuoto quello che non usi.\n\nSalvatore Lentini · DomHouse.it",
+        "data": {
+          "calendari": "Calendari",
+          "google": "Dispositivi Google",
+          "tts": "Voce per Google (motore TTS)",
+          "alexa": "Dispositivi Alexa",
+          "dispositivi": "Dispositivi notifica push (App Home Assistant)",
+          "altri_servizi": "Altri servizi notifica push (Opzionale / Avanzato)"
+        }
+      }
+    },
+    "error": {
+      "nessun_calendario": "Seleziona almeno un calendario",
+      "manca_tts": "Per usare Google scegli anche la voce"
+    }
+  }
+}
