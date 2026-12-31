@@ -1,0 +1,14 @@
+{
+  "domain": "calendar_notify",
+  "name": "Calendar Notify",
+  "after_dependencies": ["mobile_app", "tts"],
+  "codeowners": ["@SalvatoreITA"],
+  "config_flow": true,
+  "dependencies": ["calendar", "frontend", "http"],
+  "documentation": "https://github.com/SalvatoreITA/Calendar-Notify",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/SalvatoreITA/Calendar-Notify/issues",
+  "requirements": [],
+  "version": "3.0.1"
+}
